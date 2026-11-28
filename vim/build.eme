@@ -6,7 +6,7 @@ homepage="https://www.vim.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=vim
-version=9.2.1421
+version=9.2.1422
 release=1
 
 source="https://github.com/${name}/${name}/archive/v${version}/${name}-${version}.tar.gz
@@ -32,11 +32,10 @@ build() {
         --disable-gpm \
         --disable-xim \
         --disable-gui \
-        --disable-nls \
         \
-        --with-ex-name=vim-ex \
+        --with-ex-name="${name}-ex" \
         --with-tlib=ncursesw \
-        --with-view-name=vim-view \
+        --with-view-name="${name}-view" \
         --with-x=no \
         --with-wayland=no \
         --with-compiledby='Vylen Linux'
@@ -45,7 +44,7 @@ build() {
     make DESTDIR="${PKG}" install
 
     install -Dm644 "${SRC}/vimrc" -t "${PKG}/etc/"
-    ln -s vim "${PKG}/usr/bin/vi"
+    ln -s "${name}" "${PKG}/usr/bin/vi"
 
     # no desktop files and icons
     rm -r "${PKG}/usr/share/applications" \
