@@ -4,5 +4,8 @@ provider = "cgit"
 [source]
 url = "https://gcc.gnu.org/git/%(name).git"
 
-[cgit]
-tag_prefix = "releases/%(name)-"
+[version.normalize]
+strip_prefix = "releases/%(name)-"
+
+[version.filter]
+include = ['releases/%(name)-.*']
