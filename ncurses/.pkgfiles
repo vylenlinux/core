@@ -2325,12 +2325,14 @@ hrw-r--r-- root/root    usr/share/terminfo/l/lft-pc850 link to usr/share/terminf
 -rw-r--r-- root/root    usr/share/terminfo/l/linux+decid
 -rw-r--r-- root/root    usr/share/terminfo/l/linux+kbs
 -rw-r--r-- root/root    usr/share/terminfo/l/linux+lockeys
+-rw-r--r-- root/root    usr/share/terminfo/l/linux+pce2
 -rw-r--r-- root/root    usr/share/terminfo/l/linux+sfkeys
 -rw-r--r-- root/root    usr/share/terminfo/l/linux-16color
 -rw-r--r-- root/root    usr/share/terminfo/l/linux-alt1049
 -rw-r--r-- root/root    usr/share/terminfo/l/linux-basic
 -rw-r--r-- root/root    usr/share/terminfo/l/linux-c
 -rw-r--r-- root/root    usr/share/terminfo/l/linux-c-nc
+-rw-r--r-- root/root    usr/share/terminfo/l/linux-csi
 -rw-r--r-- root/root    usr/share/terminfo/l/linux-koi8
 -rw-r--r-- root/root    usr/share/terminfo/l/linux-koi8r
 -rw-r--r-- root/root    usr/share/terminfo/l/linux-lat
@@ -2345,6 +2347,8 @@ hrw-r--r-- root/root    usr/share/terminfo/l/lft-pc850 link to usr/share/terminf
 -rw-r--r-- root/root    usr/share/terminfo/l/linux2.6
 -rw-r--r-- root/root    usr/share/terminfo/l/linux2.6.26
 -rw-r--r-- root/root    usr/share/terminfo/l/linux3.0
+-rw-r--r-- root/root    usr/share/terminfo/l/linux7.1
+-rw-r--r-- root/root    usr/share/terminfo/l/linux7.x
 -rw-r--r-- root/root    usr/share/terminfo/l/lisa
 -rw-r--r-- root/root    usr/share/terminfo/l/lisaterm
 -rw-r--r-- root/root    usr/share/terminfo/l/lisaterm-w
