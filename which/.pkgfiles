@@ -4,3 +4,6 @@ drwxr-xr-x root/root    usr/bin/
 drwxr-xr-x root/root    usr/share/
 drwxr-xr-x root/root    usr/share/info/
 -rw-r--r-- root/root    usr/share/info/which.info.gz
+drwxr-xr-x root/root    usr/share/man/
+drwxr-xr-x root/root    usr/share/man/man1/
+-rw-r--r-- root/root    usr/share/man/man1/which.1.gz
