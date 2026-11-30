@@ -6,10 +6,10 @@ homepage="https://roy.marples.name/projects/dhcpcd"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=dhcpcd
-version=10.5.2
+version=10.5.3
 release=1
+backup="etc/${name}/${name}.conf"
 source="https://github.com/NetworkConfiguration/${name}/releases/download/v${version}/${name}-${version}.tar.xz"
-backup="etc/dhcpcd/dhcpcd.conf"
 
 build() {
     # shellcheck disable=SC2164
@@ -18,11 +18,11 @@ build() {
     ./configure \
         --prefix=/usr \
         --sbindir=/usr/bin \
-        --libexecdir=/usr/lib/dhcpcd \
-        --dbdir=/var/lib/dhcpcd \
-        --sysconfdir=/etc/dhcpcd \
-        --rundir=/run/dhcpcd \
-        --privsepuser=dhcpcd
+        --libexecdir="/usr/lib/${name}" \
+        --dbdir="/var/lib/${name}" \
+        --sysconfdir="/etc/${name}" \
+        --rundir="/run/${name}" \
+        --privsepuser="${name}"
 
     make
     make DESTDIR="${PKG}" install
