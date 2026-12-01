@@ -358,18 +358,22 @@ lrwxrwxrwx root/root    usr/share/man/man3/ASN1_STRING_TABLE.3ssl.gz -> ASN1_STR
 -rw-r--r-- root/root    usr/share/man/man3/ASN1_STRING_TABLE_add.3ssl.gz
 lrwxrwxrwx root/root    usr/share/man/man3/ASN1_STRING_TABLE_cleanup.3ssl.gz -> ASN1_STRING_TABLE_add.3ssl.gz
 lrwxrwxrwx root/root    usr/share/man/man3/ASN1_STRING_TABLE_get.3ssl.gz -> ASN1_STRING_TABLE_add.3ssl.gz
+lrwxrwxrwx root/root    usr/share/man/man3/ASN1_STRING_clear_free.3ssl.gz -> ASN1_STRING_new.3ssl.gz
 lrwxrwxrwx root/root    usr/share/man/man3/ASN1_STRING_cmp.3ssl.gz -> ASN1_STRING_length.3ssl.gz
+lrwxrwxrwx root/root    usr/share/man/man3/ASN1_STRING_copy.3ssl.gz -> ASN1_STRING_length.3ssl.gz
 lrwxrwxrwx root/root    usr/share/man/man3/ASN1_STRING_dup.3ssl.gz -> ASN1_STRING_length.3ssl.gz
 lrwxrwxrwx root/root    usr/share/man/man3/ASN1_STRING_free.3ssl.gz -> ASN1_STRING_new.3ssl.gz
 lrwxrwxrwx root/root    usr/share/man/man3/ASN1_STRING_get0_data.3ssl.gz -> ASN1_STRING_length.3ssl.gz
 lrwxrwxrwx root/root    usr/share/man/man3/ASN1_STRING_get_length.3ssl.gz -> ASN1_STRING_length.3ssl.gz
 -rw-r--r-- root/root    usr/share/man/man3/ASN1_STRING_length.3ssl.gz
+lrwxrwxrwx root/root    usr/share/man/man3/ASN1_STRING_length_set.3ssl.gz -> ASN1_STRING_length.3ssl.gz
 -rw-r--r-- root/root    usr/share/man/man3/ASN1_STRING_new.3ssl.gz
 lrwxrwxrwx root/root    usr/share/man/man3/ASN1_STRING_new_not_owned.3ssl.gz -> ASN1_STRING_new.3ssl.gz
 lrwxrwxrwx root/root    usr/share/man/man3/ASN1_STRING_print.3ssl.gz -> ASN1_STRING_print_ex.3ssl.gz
 -rw-r--r-- root/root    usr/share/man/man3/ASN1_STRING_print_ex.3ssl.gz
 lrwxrwxrwx root/root    usr/share/man/man3/ASN1_STRING_print_ex_fp.3ssl.gz -> ASN1_STRING_print_ex.3ssl.gz
 lrwxrwxrwx root/root    usr/share/man/man3/ASN1_STRING_set.3ssl.gz -> ASN1_STRING_length.3ssl.gz
+lrwxrwxrwx root/root    usr/share/man/man3/ASN1_STRING_set0.3ssl.gz -> ASN1_STRING_length.3ssl.gz
 lrwxrwxrwx root/root    usr/share/man/man3/ASN1_STRING_set1_data.3ssl.gz -> ASN1_STRING_length.3ssl.gz
 lrwxrwxrwx root/root    usr/share/man/man3/ASN1_STRING_set1_string.3ssl.gz -> ASN1_STRING_length.3ssl.gz
 lrwxrwxrwx root/root    usr/share/man/man3/ASN1_STRING_to_UTF8.3ssl.gz -> ASN1_STRING_length.3ssl.gz
