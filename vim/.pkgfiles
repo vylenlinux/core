@@ -1299,6 +1299,7 @@ drwxr-xr-x root/root    usr/share/vim/vim92/indent/
 -rw-r--r-- root/root    usr/share/vim/vim92/indent/sqlanywhere.vim
 -rw-r--r-- root/root    usr/share/vim/vim92/indent/sshconfig.vim
 -rw-r--r-- root/root    usr/share/vim/vim92/indent/stylus.vim
+-rw-r--r-- root/root    usr/share/vim/vim92/indent/swift.vim
 -rw-r--r-- root/root    usr/share/vim/vim92/indent/systemverilog.vim
 -rw-r--r-- root/root    usr/share/vim/vim92/indent/tcl.vim
 -rw-r--r-- root/root    usr/share/vim/vim92/indent/tcsh.vim
