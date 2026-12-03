@@ -6,7 +6,7 @@ homepage="https://curl.se/docs/caextract.html"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=ca-certificates
-version=2026.11.05
+version=2026.12.03
 release=1
 
 _version="$(printf '%s' "${version}" | tr '.' '-')"
