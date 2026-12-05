@@ -7,7 +7,7 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=bash
 version=5.3.20
-release=1
+release=2
 
 backup="etc/profile
     etc/bashrc"
@@ -44,10 +44,13 @@ build() {
 
     ./configure \
         --prefix=/usr \
-        --with-curses \
+        \
         --enable-readline \
-        --without-bash-malloc \
-        --with-installed-readline
+        \
+        --with-curses \
+        --with-installed-readline \
+        \
+        --without-bash-malloc
 
     make
     make DESTDIR="${PKG}" install
