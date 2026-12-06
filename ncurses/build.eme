@@ -7,10 +7,10 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=ncurses
 version=6.6
-release=3
+release=4
 
 _version="$(printf "%s" "${version}" | sed 's/\./_/g')"
-snapshot=20261128
+snapshot=20261205
 
 source="${name}-${version}-${snapshot}.tar.gz::https://github.com/ThomasDickey/${name}-snapshots/archive/v${_version}_${snapshot}.tar.gz"
 
@@ -22,12 +22,15 @@ build() {
     ./configure \
         --prefix=/usr \
         --mandir=/usr/share/man \
+        \
+        --enable-pc-files \
+        --enable-widec \
+        \
         --with-pkg-config-libdir=/usr/lib/pkgconfig \
         --with-shared \
+        \
         --without-debug \
-        --without-normal \
-        --enable-pc-files \
-        --enable-widec
+        --without-normal
 
     make
     make DESTDIR="${PKG}" install

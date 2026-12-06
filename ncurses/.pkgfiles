@@ -2404,6 +2404,7 @@ hrw-r--r-- root/root    usr/share/terminfo/m/minitel link to usr/share/terminfo/
 hrw-r--r-- root/root    usr/share/terminfo/m/minitel-2 link to usr/share/terminfo/m/m2-nam
 hrw-r--r-- root/root    usr/share/terminfo/m/minitel-2-nam link to usr/share/terminfo/m/m2-nam
 -rw-r--r-- root/root    usr/share/terminfo/m/minitel1
+-rw-r--r-- root/root    usr/share/terminfo/m/minitel1-l12
 -rw-r--r-- root/root    usr/share/terminfo/m/minitel1-nb
 -rw-r--r-- root/root    usr/share/terminfo/m/minitel12-80
 -rw-r--r-- root/root    usr/share/terminfo/m/minitel1b
@@ -2987,6 +2988,7 @@ hrw-r--r-- root/root    usr/share/terminfo/s/sc415 link to usr/share/terminfo/s/
 -rw-r--r-- root/root    usr/share/terminfo/s/screen.linux-m2
 hrw-r--r-- root/root    usr/share/terminfo/s/screen.linux-s link to usr/share/terminfo/s/screen.linux
 -rw-r--r-- root/root    usr/share/terminfo/s/screen.minitel1
+-rw-r--r-- root/root    usr/share/terminfo/s/screen.minitel1-l12
 -rw-r--r-- root/root    usr/share/terminfo/s/screen.minitel1-nb
 hrw-r--r-- root/root    usr/share/terminfo/s/screen.minitel12-80 link to usr/share/terminfo/s/screen.minitel1b-80
 -rw-r--r-- root/root    usr/share/terminfo/s/screen.minitel1b
