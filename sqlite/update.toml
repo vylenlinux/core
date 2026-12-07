@@ -1,5 +1,7 @@
 name = "sqlite"
-provider = "repology"
+provider = "html"
 
-[source]
-package = "sqlite"
+[html]
+url = "https://www.sqlite.org/chronology.html"
+selector = "td[data-sortkey]"
+version_regex = '^([0-9]+\.[0-9]+\.[0-9]+)$'

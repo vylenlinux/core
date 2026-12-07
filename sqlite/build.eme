@@ -6,7 +6,7 @@ homepage="https://www.sqlite.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=sqlite
-version=3.54.1
+version=3.55.0
 release=1
 
 # shellcheck disable=SC2046
@@ -32,13 +32,12 @@ build() {
 
     ./configure \
         --prefix=/usr \
+        \
         --disable-static \
+        \
         --enable-fts3 \
         --enable-fts4 \
         --enable-fts5
-
-    # shellcheck disable=SC2016
-    sed -i -e 's/$(LDFLAGS.libsqlite3)/ -Wl,-O1,--as-needed \0/g' main.mk
 
     make
     make DESTDIR="${PKG}" install
