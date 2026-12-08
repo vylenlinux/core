@@ -1,5 +1,9 @@
 name = "zlib"
-provider = "repology"
+provider = "github"
 
 [source]
-package = "zlib"
+owner = "madler"
+repo = "%(name)"
+
+[github]
+use_releases = true
