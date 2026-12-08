@@ -1,5 +1,5 @@
 name = "iproute2"
-provider = "repology"
+provider = "cgit"
 
 [source]
-package = "iproute2"
+url = "https://git.kernel.org/pub/scm/network/%(name)/%(name).git"
