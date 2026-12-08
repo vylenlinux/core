@@ -1,5 +1,7 @@
 name = "psmisc"
-provider = "repology"
+provider = "sourceforge"
 
-[source]
-package = "psmisc"
+[sourceforge]
+project = "%(name)"
+path = "%(name)"
+filename = "%(name)-%(version).tar.xz"
