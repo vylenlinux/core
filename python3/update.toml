@@ -1,5 +1,9 @@
 name = "python3"
-provider = "repology"
+provider = "github"
 
 [source]
-package = "python"
+owner = "python"
+repo = "cpython"
+
+[version.filter]
+exclude = ['.*[ab].*'] # devel

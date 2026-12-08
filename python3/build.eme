@@ -6,7 +6,7 @@ homepage="https://www.python.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=python3
-version=3.15.2
+version=3.15.3
 release=1
 
 source="${name}-${version}.tar.xz::https://www.python.org/ftp/python/${version}/Python-${version}.tar.xz
@@ -28,16 +28,16 @@ build() {
 
     ./configure \
         --prefix=/usr \
-        --enable-computed-gotos \
-        --enable-dbmliborder=gdm:ndbm \
+        \
         --enable-ipv6 \
         --enable-loadable-sqlite-extensions \
         --enable-optimizations \
         --enable-shared \
+        \
         --with-lto \
         --with-system-expat \
-        --with-system-ffi \
         --with-tzpath=/usr/share/zoneinfo \
+        \
         --without-ensurepip
 
     # Hack to avoid building again
