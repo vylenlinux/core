@@ -2,4 +2,4 @@ name = "procps-ng"
 provider = "gitlab"
 
 [source]
-project = "procps-ng/procps"
+project = "%(name)/procps"
