@@ -1,5 +1,7 @@
 name = "elfutils"
-provider = "repology"
+provider = "html"
 
-[source]
-package = "elfutils"
+[html]
+url = "https://sourceware.org/%(name)/"
+selector = "p a[href*='%(name)-devel/']"
+version_regex = '^([0-9]+(?:\.[0-9]+)+)$'

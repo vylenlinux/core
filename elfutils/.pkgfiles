@@ -35,21 +35,46 @@ drwxr-xr-x root/root    usr/include/elfutils/
 -rw-r--r-- root/root    usr/include/nlist.h
 drwxr-xr-x root/root    usr/lib/
 -rwxr-xr-x root/root    usr/lib/libasm-0.197.so
--rw-r--r-- root/root    usr/lib/libasm.a
 lrwxrwxrwx root/root    usr/lib/libasm.so -> libasm.so.1
 lrwxrwxrwx root/root    usr/lib/libasm.so.1 -> libasm-0.197.so
 -rwxr-xr-x root/root    usr/lib/libdw-0.197.so
--rw-r--r-- root/root    usr/lib/libdw.a
 lrwxrwxrwx root/root    usr/lib/libdw.so -> libdw.so.1
 lrwxrwxrwx root/root    usr/lib/libdw.so.1 -> libdw-0.197.so
 -rwxr-xr-x root/root    usr/lib/libelf-0.197.so
--rw-r--r-- root/root    usr/lib/libelf.a
 lrwxrwxrwx root/root    usr/lib/libelf.so -> libelf.so.1
 lrwxrwxrwx root/root    usr/lib/libelf.so.1 -> libelf-0.197.so
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/libdw.pc
 -rw-r--r-- root/root    usr/lib/pkgconfig/libelf.pc
 drwxr-xr-x root/root    usr/share/
+drwxr-xr-x root/root    usr/share/locale/
+drwxr-xr-x root/root    usr/share/locale/de/
+drwxr-xr-x root/root    usr/share/locale/de/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/elfutils.mo
+drwxr-xr-x root/root    usr/share/locale/en@boldquot/
+drwxr-xr-x root/root    usr/share/locale/en@boldquot/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/en@boldquot/LC_MESSAGES/elfutils.mo
+drwxr-xr-x root/root    usr/share/locale/en@quot/
+drwxr-xr-x root/root    usr/share/locale/en@quot/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/en@quot/LC_MESSAGES/elfutils.mo
+drwxr-xr-x root/root    usr/share/locale/es/
+drwxr-xr-x root/root    usr/share/locale/es/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/elfutils.mo
+drwxr-xr-x root/root    usr/share/locale/ja/
+drwxr-xr-x root/root    usr/share/locale/ja/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/ja/LC_MESSAGES/elfutils.mo
+drwxr-xr-x root/root    usr/share/locale/ka/
+drwxr-xr-x root/root    usr/share/locale/ka/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/elfutils.mo
+drwxr-xr-x root/root    usr/share/locale/pl/
+drwxr-xr-x root/root    usr/share/locale/pl/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/pl/LC_MESSAGES/elfutils.mo
+drwxr-xr-x root/root    usr/share/locale/sv/
+drwxr-xr-x root/root    usr/share/locale/sv/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/sv/LC_MESSAGES/elfutils.mo
+drwxr-xr-x root/root    usr/share/locale/uk/
+drwxr-xr-x root/root    usr/share/locale/uk/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/elfutils.mo
 drwxr-xr-x root/root    usr/share/man/
 drwxr-xr-x root/root    usr/share/man/man1/
 -rw-r--r-- root/root    usr/share/man/man1/debuginfod-find.1.gz

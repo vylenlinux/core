@@ -7,24 +7,27 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=elfutils
 version=0.197
-release=1
+release=2
 source="https://sourceware.org/ftp/${name}/${version}/${name}-${version}.tar.bz2"
 
 build() {
     # shellcheck disable=SC2164
     cd "${name}-${version}"
-    export CFLAGS="${CFLAGS} -ffat-lto-objects"
 
     ./configure \
         --prefix=/usr \
-        --program-prefix="eu-" \
         --sysconfdir=/etc \
-        --disable-debuginfod \
-        --disable-libdebuginfod \
-        --disable-nls \
+        \
+        --program-prefix="eu-" \
+        \
+        --enable-maintainer-mode \
         --enable-deterministic-archives \
-        --without-zstd
+        \
+        --disable-debuginfod \
+        --disable-libdebuginfod
 
     make
     make DESTDIR="${PKG}" install
+
+    find "${PKG}/usr/lib" -type f -name '*.a' -delete
 }
