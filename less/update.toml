@@ -1,5 +1,8 @@
 name = "less"
-provider = "repology"
+provider = "html"
 
-[source]
-package = "less"
+[html]
+url = "https://www.greenwoodsoftware.com/%(name)/download.html"
+selector = "a[href$='.tar.gz']"
+attribute = "href"
+version_regex = '^%(name)-(.*)\.tar\.gz$'
