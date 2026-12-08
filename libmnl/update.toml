@@ -1,5 +1,6 @@
 name = "libmnl"
-provider = "repology"
+provider = "ftp"
 
-[source]
-package = "libmnl"
+[ftp]
+url = "https://www.netfilter.org/pub/%(name)/"
+filename = "%(name)-%(version).tar.bz2"
