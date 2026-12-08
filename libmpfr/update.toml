@@ -1,5 +1,6 @@
 name = "libmpfr"
-provider = "repology"
+provider = "ftp"
 
-[source]
-package = "mpfr"
+[ftp]
+url = "https://ftp.gnu.org/gnu/mpfr/"
+filename = "mpfr-%(version).tar.xz"
