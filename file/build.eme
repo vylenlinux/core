@@ -9,7 +9,7 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=file
 version=5.48
 release=1
-source="ftp://ftp.astron.com/pub/${name}/${name}-${version}.tar.gz"
+source="https://astron.com/pub/${name}/${name}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164

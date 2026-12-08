@@ -1,5 +1,6 @@
 name = "file"
-provider = "repology"
+provider = "ftp"
 
-[source]
-package = "file"
+[ftp]
+url = "https://astron.com/pub/%(name)/"
+filename = "%(name)-%(version).tar.gz"
