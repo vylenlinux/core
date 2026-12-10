@@ -7,21 +7,18 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=python3-setuptools
 version=84.2.1
-release=1
+release=2
 source="${name}-${version}.tar.gz::https://files.pythonhosted.org/packages/source/s/${name#*-}/${name#*-}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
     cd "setuptools-${version}"
 
-    export SETUPTOOLS_INSTALL_WINDOWS_SPECIFIC_FILES=0
-    export PYTHONDONTWRITEBYTECODE=1
+    gpep517 build-wheel \
+        --wheel-dir .dist \
+        --output-fd 3 3>&1 >&2
 
-    python3 setup.py build
+    python3 -m installer -d "${PKG}" .dist/*.whl
 
-    python3 setup.py install \
-        --prefix=/usr \
-        --root="${PKG}" \
-        --optimize=1 \
-        --skip-build
+    rm -f "${PKG}/usr/lib"/python3.*/site-packages/setuptools/*.exe
 }
