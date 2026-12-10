@@ -6,23 +6,25 @@ homepage="https://gitlab.com/procps-ng/procps"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=procps-ng
-version=4.0.7
+version=4.0.8
 release=1
 source="https://sourceforge.net/projects/${name}/files/Production/${name}-${version}.tar.xz"
 
 build() {
     # shellcheck disable=SC2164
     cd "${name}-${version}"
-    export CONFIG_SHELL=/bin/bash
+    export CONFIG_SHELL=/usr/bin/bash
 
     ./configure \
         --prefix=/usr \
         --sbindir=/usr/bin \
+        \
         --disable-kill \
         --disable-modern-top \
         --disable-rpath \
         --disable-static \
         --disable-w-from \
+        \
         --with-ncurses \
         --with-systemd
 

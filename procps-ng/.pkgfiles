@@ -28,9 +28,9 @@ drwxr-xr-x root/root    usr/include/libproc2/
 -rw-r--r-- root/root    usr/include/libproc2/vmstat.h
 -rw-r--r-- root/root    usr/include/libproc2/xtra-procps-debug.h
 drwxr-xr-x root/root    usr/lib/
-lrwxrwxrwx root/root    usr/lib/libproc2.so -> libproc2.so.1.0.2
-lrwxrwxrwx root/root    usr/lib/libproc2.so.1 -> libproc2.so.1.0.2
--rwxr-xr-x root/root    usr/lib/libproc2.so.1.0.2
+lrwxrwxrwx root/root    usr/lib/libproc2.so -> libproc2.so.1.0.3
+lrwxrwxrwx root/root    usr/lib/libproc2.so.1 -> libproc2.so.1.0.3
+-rwxr-xr-x root/root    usr/lib/libproc2.so.1.0.3
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/libproc2.pc
 drwxr-xr-x root/root    usr/share/
@@ -50,6 +50,9 @@ drwxr-xr-x root/root    usr/share/locale/ka/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/ko/
 drwxr-xr-x root/root    usr/share/locale/ko/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ko/LC_MESSAGES/procps-ng.mo
+drwxr-xr-x root/root    usr/share/locale/lv/
+drwxr-xr-x root/root    usr/share/locale/lv/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/lv/LC_MESSAGES/procps-ng.mo
 drwxr-xr-x root/root    usr/share/locale/pl/
 drwxr-xr-x root/root    usr/share/locale/pl/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/pl/LC_MESSAGES/procps-ng.mo
@@ -71,12 +74,14 @@ drwxr-xr-x root/root    usr/share/locale/vi/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/zh_CN/
 drwxr-xr-x root/root    usr/share/locale/zh_CN/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/procps-ng.mo
+drwxr-xr-x root/root    usr/share/locale/zh_TW/
+drwxr-xr-x root/root    usr/share/locale/zh_TW/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/zh_TW/LC_MESSAGES/procps-ng.mo
 drwxr-xr-x root/root    usr/share/man/
 drwxr-xr-x root/root    usr/share/man/de/
 drwxr-xr-x root/root    usr/share/man/de/man1/
 -rw-r--r-- root/root    usr/share/man/de/man1/free.1.gz
 -rw-r--r-- root/root    usr/share/man/de/man1/pgrep.1.gz
--rw-r--r-- root/root    usr/share/man/de/man1/pidof.1.gz
 -rw-r--r-- root/root    usr/share/man/de/man1/pmap.1.gz
 -rw-r--r-- root/root    usr/share/man/de/man1/ps.1.gz
 -rw-r--r-- root/root    usr/share/man/de/man1/pwdx.1.gz
@@ -134,7 +139,6 @@ drwxr-xr-x root/root    usr/share/man/man8/
 drwxr-xr-x root/root    usr/share/man/pl/
 drwxr-xr-x root/root    usr/share/man/pl/man1/
 -rw-r--r-- root/root    usr/share/man/pl/man1/free.1.gz
--rw-r--r-- root/root    usr/share/man/pl/man1/pidof.1.gz
 -rw-r--r-- root/root    usr/share/man/pl/man1/pmap.1.gz
 -rw-r--r-- root/root    usr/share/man/pl/man1/pwdx.1.gz
 -rw-r--r-- root/root    usr/share/man/pl/man1/slabtop.1.gz
@@ -157,7 +161,6 @@ drwxr-xr-x root/root    usr/share/man/ro/
 drwxr-xr-x root/root    usr/share/man/ro/man1/
 -rw-r--r-- root/root    usr/share/man/ro/man1/free.1.gz
 -rw-r--r-- root/root    usr/share/man/ro/man1/pgrep.1.gz
--rw-r--r-- root/root    usr/share/man/ro/man1/pidof.1.gz
 -rw-r--r-- root/root    usr/share/man/ro/man1/pmap.1.gz
 -rw-r--r-- root/root    usr/share/man/ro/man1/ps.1.gz
 -rw-r--r-- root/root    usr/share/man/ro/man1/pwdx.1.gz
@@ -180,7 +183,6 @@ drwxr-xr-x root/root    usr/share/man/sv/
 drwxr-xr-x root/root    usr/share/man/sv/man1/
 -rw-r--r-- root/root    usr/share/man/sv/man1/free.1.gz
 -rw-r--r-- root/root    usr/share/man/sv/man1/pgrep.1.gz
--rw-r--r-- root/root    usr/share/man/sv/man1/pidof.1.gz
 -rw-r--r-- root/root    usr/share/man/sv/man1/pmap.1.gz
 -rw-r--r-- root/root    usr/share/man/sv/man1/ps.1.gz
 -rw-r--r-- root/root    usr/share/man/sv/man1/pwdx.1.gz
@@ -203,7 +205,6 @@ drwxr-xr-x root/root    usr/share/man/uk/
 drwxr-xr-x root/root    usr/share/man/uk/man1/
 -rw-r--r-- root/root    usr/share/man/uk/man1/free.1.gz
 -rw-r--r-- root/root    usr/share/man/uk/man1/pgrep.1.gz
--rw-r--r-- root/root    usr/share/man/uk/man1/pidof.1.gz
 -rw-r--r-- root/root    usr/share/man/uk/man1/pmap.1.gz
 -rw-r--r-- root/root    usr/share/man/uk/man1/ps.1.gz
 -rw-r--r-- root/root    usr/share/man/uk/man1/pwdx.1.gz
@@ -226,7 +227,6 @@ drwxr-xr-x root/root    usr/share/man/zh_CN/
 drwxr-xr-x root/root    usr/share/man/zh_CN/man1/
 -rw-r--r-- root/root    usr/share/man/zh_CN/man1/free.1.gz
 -rw-r--r-- root/root    usr/share/man/zh_CN/man1/pgrep.1.gz
--rw-r--r-- root/root    usr/share/man/zh_CN/man1/pidof.1.gz
 -rw-r--r-- root/root    usr/share/man/zh_CN/man1/pmap.1.gz
 -rw-r--r-- root/root    usr/share/man/zh_CN/man1/ps.1.gz
 -rw-r--r-- root/root    usr/share/man/zh_CN/man1/pwdx.1.gz
