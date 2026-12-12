@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Utility for generating programs that recognize patterns in text"
+description="A tool for generating text-scanning programs"
 homepage="https://github.com/westes/flex"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
