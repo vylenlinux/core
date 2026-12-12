@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Utilities for showing and setting the basic system characteristics"
+description="The basic file, shell and text manipulation utilities of the GNU operating system"
 homepage="https://www.gnu.org/software/coreutils/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
