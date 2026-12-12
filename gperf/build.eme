@@ -1,4 +1,4 @@
-description="Generates a perfect hash function from a key set"
+description="Perfect hash function generator"
 homepage="https://www.gnu.org/software/gperf/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
