@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="The GNU compiler collection, which includes the C and C++ compilers"
+description="The GNU Compiler Collection - C and C++ frontends"
 homepage="https://gcc.gnu.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
