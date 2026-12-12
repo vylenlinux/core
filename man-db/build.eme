@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Tools for reading manual pages"
+description="A utility for reading man pages"
 homepage="https://gitlab.com/man-db/man-db"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
