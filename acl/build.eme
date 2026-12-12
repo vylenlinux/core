@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Utilities to administer Access Control Lists, which are used to define more fine-grained discretionary access rights for files and directories"
+description="Access control list utilities, libraries and headers"
 homepage="https://savannah.nongnu.org/projects/acl"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
