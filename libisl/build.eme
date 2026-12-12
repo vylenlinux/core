@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="An Integer Set Library for the Polyhedral Model"
-homepage="https://isl.gforge.inria.fr/"
+description="Library for manipulating sets and relations of integer points bounded by linear constraints"
+homepage="https://libisl.sourceforge.io"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libisl
