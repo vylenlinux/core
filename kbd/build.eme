@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Key-table files, console fonts, and keyboard utilities"
-homepage="https://www.kbd-project.org/"
+description="Keytable files and keyboard utilities"
+homepage="http://www.kbd-project.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kbd
