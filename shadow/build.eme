@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Programs for handling passwords in a secure way"
+description="Password and account management tool suite with support for shadow files and PAM"
 homepage="https://github.com/shadow-maint/shadow"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
