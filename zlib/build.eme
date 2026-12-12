@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Compression and decompression routines used by some programs"
-homepage="https://zlib.net"
+description="Compression library implementing the deflate compression method found in gzip and PKZIP"
+homepage="https://www.zlib.net/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=zlib
