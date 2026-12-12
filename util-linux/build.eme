@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Utilities for handling file systems, consoles, partitions, and messages"
+description="Miscellaneous system utilities for Linux"
 homepage="https://github.com/util-linux/util-linux"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
