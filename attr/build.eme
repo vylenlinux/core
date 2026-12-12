@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Utilities to administer the extended attributes on filesystem objects"
+description="Extended attribute support library for ACL support"
 homepage="https://savannah.nongnu.org/projects/attr"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
