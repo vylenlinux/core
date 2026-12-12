@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Programs for basic and advanced IPV4-based networking"
+description="IP Routing Utilities"
 homepage="https://git.kernel.org/pub/scm/network/iproute2/iproute2.git"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
