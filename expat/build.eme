@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A stream oriented C library for parsing XML"
+description="An XML parser library"
 homepage="https://libexpat.github.io"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
