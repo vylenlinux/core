@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Programs to find files"
+description="GNU utilities to locate files"
 homepage="https://www.gnu.org/software/findutils/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
