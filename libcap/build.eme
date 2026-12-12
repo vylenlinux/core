@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Implements the user-space interfaces to the POSIX 1003.1e capabilities available in Linux kernels"
+description="POSIX 1003.1e capabilities"
 homepage="https://sites.google.com/site/fullycapable/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
