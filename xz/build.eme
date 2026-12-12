@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Library and command line tools for XZ and LZMA compressed files"
-homepage="https://xz.tukaani.org/xz-utils/"
+homepage="https://tukaani.org/xz/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xz
