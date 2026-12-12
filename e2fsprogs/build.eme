@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="utilities for handling the ext2, ext3 and ext4 file system"
-homepage="https://e2fsprogs.sourceforge.net/"
+description="Ext2/3/4 filesystem utilities"
+homepage="http://e2fsprogs.sourceforge.net"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=e2fsprogs
