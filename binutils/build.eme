@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A collection of binary tools"
+description="A set of programs to assemble and manipulate binary and object files"
 homepage="https://www.gnu.org/software/binutils/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
