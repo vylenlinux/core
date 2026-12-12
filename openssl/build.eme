@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Management tools and libraries relating to cryptography"
+description="The Open Source toolkit for cryptography and Transport Layer Security"
 homepage="https://www.openssl.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
