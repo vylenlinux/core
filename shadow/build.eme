@@ -6,7 +6,7 @@ homepage="https://github.com/shadow-maint/shadow"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=shadow
-version=4.20.4
+version=4.20.5
 release=1
 
 backup="etc/login.defs
@@ -27,21 +27,25 @@ build() {
 
     ./configure \
         --prefix=/usr \
+        --sysconfdir=/etc \
         --bindir=/usr/bin \
         --sbindir=/usr/bin \
         --libdir=/usr/bin \
-        --sysconfdir=/etc \
+        \
         --enable-logind \
         --enable-lastlog \
+        \
         --disable-nls \
         --disable-static \
+        \
         --with-libpam \
         --with-yescrypt \
+        --with-group-name-max-length=32 \
+        \
         --without-audit \
         --without-bcrypt \
         --without-libbsd \
-        --without-selinux \
-        --with-group-name-max-length=32
+        --without-selinux
 
     make
     make pamddir= DESTDIR="${PKG}" install
