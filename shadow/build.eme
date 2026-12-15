@@ -20,8 +20,8 @@ build() {
     cd "${name}-${version}"
 
     # shellcheck disable=SC2016
-    sed -i 's|^usbindir = ${prefix}/sbin$|usbindir = ${prefix}/bin|' src/Makefile.am
-    sed -i -e 's/^#ENCRYPT_METHOD.*/ENCRYPT_METHOD YESCRYPT/' etc/login.defs
+    sed 's|^usbindir = ${prefix}/sbin$|usbindir = ${prefix}/bin|' -i src/Makefile.am
+    sed 's/^#ENCRYPT_METHOD.*/ENCRYPT_METHOD YESCRYPT/' -i etc/login.defs
 
     autoreconf -fi
 
@@ -30,7 +30,7 @@ build() {
         --sysconfdir=/etc \
         --bindir=/usr/bin \
         --sbindir=/usr/bin \
-        --libdir=/usr/bin \
+        --libdir=/usr/lib \
         \
         --enable-logind \
         --enable-lastlog \
@@ -53,7 +53,7 @@ build() {
     install -Dm600 "${SRC}/useradd.defaults" "${PKG}/etc/default/useradd"
 
     do_pam chage chpasswd login passwd su
-    sed -e "s/chpasswd/newusers/" "${PKG}/usr/lib/pam.d/chpasswd" > "${PKG}/usr/lib/pam.d/newusers"
+    sed "s/chpasswd/newusers/" "${PKG}/usr/lib/pam.d/chpasswd" > "${PKG}/usr/lib/pam.d/newusers"
 
     for bin in chfn chgpasswd chsh groupadd groupdel groupmems groupmod useradd userdel usermod; do
         install -m644 "${PKG}/usr/lib/pam.d/chage" "${PKG}/usr/lib/pam.d/${bin}"

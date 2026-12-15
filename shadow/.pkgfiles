@@ -19,9 +19,6 @@ drwxr-xr-x root/root    usr/bin/
 -rwxr-xr-x root/root    usr/bin/grpconv
 -rwxr-xr-x root/root    usr/bin/grpunconv
 -rwxr-xr-x root/root    usr/bin/lastlog
-lrwxrwxrwx root/root    usr/bin/libsubid.so -> libsubid.so.6.0.0
-lrwxrwxrwx root/root    usr/bin/libsubid.so.6 -> libsubid.so.6.0.0
--rwxr-xr-x root/root    usr/bin/libsubid.so.6.0.0
 -rwxr-xr-x root/root    usr/bin/login
 -rwsr-xr-x root/root    usr/bin/newgidmap
 -rwsr-xr-x root/root    usr/bin/newgrp
@@ -43,6 +40,9 @@ drwxr-xr-x root/root    usr/include/
 drwxr-xr-x root/root    usr/include/shadow/
 -rw-r--r-- root/root    usr/include/shadow/subid.h
 drwxr-xr-x root/root    usr/lib/
+lrwxrwxrwx root/root    usr/lib/libsubid.so -> libsubid.so.6.0.0
+lrwxrwxrwx root/root    usr/lib/libsubid.so.6 -> libsubid.so.6.0.0
+-rwxr-xr-x root/root    usr/lib/libsubid.so.6.0.0
 drwxr-xr-x root/root    usr/lib/pam.d/
 -rw-r--r-- root/root    usr/lib/pam.d/chage
 -rw-r--r-- root/root    usr/lib/pam.d/chfn
