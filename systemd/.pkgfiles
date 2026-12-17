@@ -6,6 +6,7 @@ drwxr-xr-x root/root    etc/X11/xinit/xinitrc.d/
 drwxr-xr-x root/root    etc/binfmt.d/
 drwx------ root/root    etc/credstore.encrypted/
 drwx------ root/root    etc/credstore/
+drwxr-xr-x root/root    etc/machine-tags.d/
 drwxr-xr-x root/root    etc/modules-load.d/
 drwxr-xr-x root/root    etc/profile.d/
 lrwxrwxrwx root/root    etc/profile.d/70-systemd-shell-extra.sh -> ../../usr/lib/systemd/profile.d/70-systemd-shell-extra.sh
@@ -23,6 +24,7 @@ drwxr-xr-x root/root    etc/systemd/network/
 -rw-r--r-- root/root    etc/systemd/networkd.conf
 -rw-r--r-- root/root    etc/systemd/oomd.conf
 -rw-r--r-- root/root    etc/systemd/pstore.conf
+-rw-r--r-- root/root    etc/systemd/report-geoip.conf
 -rw-r--r-- root/root    etc/systemd/resolved.conf
 -rw-r--r-- root/root    etc/systemd/sleep.conf
 -rw-r--r-- root/root    etc/systemd/system.conf
@@ -85,6 +87,7 @@ lrwxrwxrwx root/root    usr/bin/systemd-confext -> systemd-sysext
 -rwxr-xr-x root/root    usr/bin/systemd-id128
 -rwxr-xr-x root/root    usr/bin/systemd-inhibit
 -rwxr-xr-x root/root    usr/bin/systemd-machine-id-setup
+-rwxr-xr-x root/root    usr/bin/systemd-manifest
 -rwxr-xr-x root/root    usr/bin/systemd-mount
 -rwxr-xr-x root/root    usr/bin/systemd-mstack
 -rwxr-xr-x root/root    usr/bin/systemd-mute-console
@@ -140,11 +143,12 @@ lrwxrwxrwx root/root    usr/lib/environment.d/99-environment.conf -> ../../../et
 -rwxr-xr-x root/root    usr/lib/libnss_resolve.so.2
 -rwxr-xr-x root/root    usr/lib/libnss_systemd.so.2
 lrwxrwxrwx root/root    usr/lib/libsystemd.so -> libsystemd.so.0
-lrwxrwxrwx root/root    usr/lib/libsystemd.so.0 -> libsystemd.so.0.45.0
--rwxr-xr-x root/root    usr/lib/libsystemd.so.0.45.0
+lrwxrwxrwx root/root    usr/lib/libsystemd.so.0 -> libsystemd.so.0.46.0
+-rwxr-xr-x root/root    usr/lib/libsystemd.so.0.46.0
 lrwxrwxrwx root/root    usr/lib/libudev.so -> libudev.so.1
-lrwxrwxrwx root/root    usr/lib/libudev.so.1 -> libudev.so.1.7.15
--rwxr-xr-x root/root    usr/lib/libudev.so.1.7.15
+lrwxrwxrwx root/root    usr/lib/libudev.so.1 -> libudev.so.1.7.16
+-rwxr-xr-x root/root    usr/lib/libudev.so.1.7.16
+drwxr-xr-x root/root    usr/lib/machine-tags.d/
 drwxr-xr-x root/root    usr/lib/modprobe.d/
 -rw-r--r-- root/root    usr/lib/modprobe.d/README
 -rw-r--r-- root/root    usr/lib/modprobe.d/systemd.conf
@@ -186,8 +190,8 @@ drwxr-xr-x root/root    usr/lib/systemd/catalog/
 drwxr-xr-x root/root    usr/lib/systemd/initrd-preset/
 -rw-r--r-- root/root    usr/lib/systemd/initrd-preset/90-systemd.preset
 -rw-r--r-- root/root    usr/lib/systemd/initrd-preset/99-default.preset
--rwxr-xr-x root/root    usr/lib/systemd/libsystemd-core-262.so
--rwxr-xr-x root/root    usr/lib/systemd/libsystemd-shared-262.so
+-rwxr-xr-x root/root    usr/lib/systemd/libsystemd-core-263.so
+-rwxr-xr-x root/root    usr/lib/systemd/libsystemd-shared-263.so
 drwxr-xr-x root/root    usr/lib/systemd/network/
 -rw-r--r-- root/root    usr/lib/systemd/network/80-6rd-tunnel.link
 -rw-r--r-- root/root    usr/lib/systemd/network/80-6rd-tunnel.network
@@ -413,6 +417,7 @@ lrwxrwxrwx root/root    usr/lib/systemd/system/sockets.target.wants/systemd-stor
 lrwxrwxrwx root/root    usr/lib/systemd/system/sockets.target.wants/systemd-storage-fs.socket -> ../systemd-storage-fs.socket
 lrwxrwxrwx root/root    usr/lib/systemd/system/sockets.target.wants/systemd-sysext.socket -> ../systemd-sysext.socket
 lrwxrwxrwx root/root    usr/lib/systemd/system/sockets.target.wants/systemd-sysinstall.socket -> ../systemd-sysinstall.socket
+lrwxrwxrwx root/root    usr/lib/systemd/system/sockets.target.wants/systemd-timedated.socket -> ../systemd-timedated.socket
 lrwxrwxrwx root/root    usr/lib/systemd/system/sockets.target.wants/systemd-udevd-kernel.socket -> ../systemd-udevd-kernel.socket
 lrwxrwxrwx root/root    usr/lib/systemd/system/sockets.target.wants/systemd-udevd-varlink.socket -> ../systemd-udevd-varlink.socket
 -rw-r--r-- root/root    usr/lib/systemd/system/soft-reboot.target
@@ -449,6 +454,7 @@ lrwxrwxrwx root/root    usr/lib/systemd/system/sysinit.target.wants/systemd-jour
 lrwxrwxrwx root/root    usr/lib/systemd/system/sysinit.target.wants/systemd-journal-flush.service -> ../systemd-journal-flush.service
 lrwxrwxrwx root/root    usr/lib/systemd/system/sysinit.target.wants/systemd-journald.service -> ../systemd-journald.service
 lrwxrwxrwx root/root    usr/lib/systemd/system/sysinit.target.wants/systemd-machine-id-commit.service -> ../systemd-machine-id-commit.service
+lrwxrwxrwx root/root    usr/lib/systemd/system/sysinit.target.wants/systemd-machine-tags.service -> ../systemd-machine-tags.service
 lrwxrwxrwx root/root    usr/lib/systemd/system/sysinit.target.wants/systemd-modules-load.service -> ../systemd-modules-load.service
 lrwxrwxrwx root/root    usr/lib/systemd/system/sysinit.target.wants/systemd-random-seed.service -> ../systemd-random-seed.service
 lrwxrwxrwx root/root    usr/lib/systemd/system/sysinit.target.wants/systemd-repart.service -> ../systemd-repart.service
@@ -516,6 +522,7 @@ lrwxrwxrwx root/root    usr/lib/systemd/system/system-update-pre.target.wants/sy
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-hwdb-update.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-hybrid-sleep.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-imds-early-network.service
+-rw-r--r-- root/root    usr/lib/systemd/system/systemd-imds-import-initrd.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-imds-import.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-imds-metrics.socket
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-imds-metrics@.service
@@ -532,6 +539,7 @@ lrwxrwxrwx root/root    usr/lib/systemd/system/system-update-pre.target.wants/sy
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-journalctl@.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-journald-audit.socket
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-journald-dev-log.socket
+-rw-r--r-- root/root    usr/lib/systemd/system/systemd-journald-metrics.socket
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-journald-sync@.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-journald-varlink@.socket
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-journald.service
@@ -539,12 +547,15 @@ lrwxrwxrwx root/root    usr/lib/systemd/system/system-update-pre.target.wants/sy
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-journald@.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-journald@.socket
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-kexec.service
+-rw-r--r-- root/root    usr/lib/systemd/system/systemd-keyring-setup.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-localed.service
+-rw-r--r-- root/root    usr/lib/systemd/system/systemd-logind-metrics.socket
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-logind-varlink.socket
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-logind.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-loop@.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-machine-id-commit.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-machine-tag@.service
+-rw-r--r-- root/root    usr/lib/systemd/system/systemd-machine-tags.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-machined.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-machined.socket
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-modules-load.service
@@ -581,8 +592,20 @@ lrwxrwxrwx root/root    usr/lib/systemd/system/system-update-pre.target.wants/sy
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-report-basic@.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-report-cgroup.socket
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-report-cgroup@.service
+-rw-r--r-- root/root    usr/lib/systemd/system/systemd-report-diskhealth.socket
+-rw-r--r-- root/root    usr/lib/systemd/system/systemd-report-diskhealth@.service
+-rw-r--r-- root/root    usr/lib/systemd/system/systemd-report-diskspace.socket
+-rw-r--r-- root/root    usr/lib/systemd/system/systemd-report-diskspace@.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-report-files.socket
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-report-files@.service
+-rw-r--r-- root/root    usr/lib/systemd/system/systemd-report-geoip.socket
+-rw-r--r-- root/root    usr/lib/systemd/system/systemd-report-geoip@.service
+-rw-r--r-- root/root    usr/lib/systemd/system/systemd-report-hwmon.socket
+-rw-r--r-- root/root    usr/lib/systemd/system/systemd-report-hwmon@.service
+-rw-r--r-- root/root    usr/lib/systemd/system/systemd-report-netstat.socket
+-rw-r--r-- root/root    usr/lib/systemd/system/systemd-report-netstat@.service
+-rw-r--r-- root/root    usr/lib/systemd/system/systemd-report-power-source.socket
+-rw-r--r-- root/root    usr/lib/systemd/system/systemd-report-power-source@.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-report-sign-plain.socket
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-report-sign-plain@.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-report-sign-tsm.socket
@@ -616,6 +639,7 @@ lrwxrwxrwx root/root    usr/lib/systemd/system/system-update-pre.target.wants/sy
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-sysusers.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-time-wait-sync.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-timedated.service
+-rw-r--r-- root/root    usr/lib/systemd/system/systemd-timedated.socket
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-timesyncd.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-tmpfiles-clean.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-tmpfiles-clean.timer
@@ -681,6 +705,7 @@ lrwxrwxrwx root/root    usr/lib/systemd/systemd-cryptsetup -> ../../bin/systemd-
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-journal-remote
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-journal-upload
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-journald
+-rwxr-xr-x root/root    usr/lib/systemd/systemd-keyring-setup
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-keyutil
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-localed
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-logind
@@ -690,7 +715,7 @@ lrwxrwxrwx root/root    usr/lib/systemd/systemd-cryptsetup -> ../../bin/systemd-
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-mountfsd
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-mountwork
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-network-generator
--rwxr-xr-x root/root    usr/lib/systemd/systemd-networkd
+lrwxrwxrwx root/root    usr/lib/systemd/systemd-networkd -> ../../bin/networkctl
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-networkd-wait-online
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-nsresourced
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-nsresourcework
@@ -705,7 +730,13 @@ lrwxrwxrwx root/root    usr/lib/systemd/systemd-cryptsetup -> ../../bin/systemd-
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-report
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-report-basic
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-report-cgroup
+-rwxr-xr-x root/root    usr/lib/systemd/systemd-report-diskhealth
+-rwxr-xr-x root/root    usr/lib/systemd/systemd-report-diskspace
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-report-files
+-rwxr-xr-x root/root    usr/lib/systemd/systemd-report-geoip
+-rwxr-xr-x root/root    usr/lib/systemd/systemd-report-hwmon
+-rwxr-xr-x root/root    usr/lib/systemd/systemd-report-netstat
+-rwxr-xr-x root/root    usr/lib/systemd/systemd-report-power-source
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-report-sign-plain
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-report-sign-tsm
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-resolved
@@ -727,6 +758,7 @@ lrwxrwxrwx root/root    usr/lib/systemd/systemd-sysroot-fstab-check -> system-ge
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-timesyncd
 lrwxrwxrwx root/root    usr/lib/systemd/systemd-udevd -> ../../bin/udevadm
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-update-done
+-rwxr-xr-x root/root    usr/lib/systemd/systemd-update-helper
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-update-utmp
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-user-runtime-dir
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-user-sessions
@@ -742,6 +774,10 @@ drwxr-xr-x root/root    usr/lib/systemd/user-generators/
 drwxr-xr-x root/root    usr/lib/systemd/user-preset/
 -rw-r--r-- root/root    usr/lib/systemd/user-preset/90-systemd.preset
 drwxr-xr-x root/root    usr/lib/systemd/user/
+drwxr-xr-x root/root    usr/lib/systemd/user/app-.scope.d/
+-rw-r--r-- root/root    usr/lib/systemd/user/app-.scope.d/10-defaults.conf
+drwxr-xr-x root/root    usr/lib/systemd/user/app-.service.d/
+-rw-r--r-- root/root    usr/lib/systemd/user/app-.service.d/10-defaults.conf
 -rw-r--r-- root/root    usr/lib/systemd/user/app.slice
 -rw-r--r-- root/root    usr/lib/systemd/user/background.slice
 -rw-r--r-- root/root    usr/lib/systemd/user/basic.target
@@ -855,12 +891,14 @@ drwxr-xr-x root/root    usr/lib/udev/hwdb.d/
 -rw-r--r-- root/root    usr/lib/udev/hwdb.d/60-autosuspend-chromiumos.hwdb
 -rw-r--r-- root/root    usr/lib/udev/hwdb.d/60-autosuspend-fingerprint-reader.hwdb
 -rw-r--r-- root/root    usr/lib/udev/hwdb.d/60-autosuspend.hwdb
+-rw-r--r-- root/root    usr/lib/udev/hwdb.d/60-block.hwdb
 -rw-r--r-- root/root    usr/lib/udev/hwdb.d/60-evdev.hwdb
 -rw-r--r-- root/root    usr/lib/udev/hwdb.d/60-input-id.hwdb
 -rw-r--r-- root/root    usr/lib/udev/hwdb.d/60-keyboard.hwdb
 -rw-r--r-- root/root    usr/lib/udev/hwdb.d/60-seat.hwdb
 -rw-r--r-- root/root    usr/lib/udev/hwdb.d/60-sensor.hwdb
 -rw-r--r-- root/root    usr/lib/udev/hwdb.d/60-tpm2.hwdb
+-rw-r--r-- root/root    usr/lib/udev/hwdb.d/60-usb-interface.hwdb
 -rw-r--r-- root/root    usr/lib/udev/hwdb.d/70-analyzers.hwdb
 -rw-r--r-- root/root    usr/lib/udev/hwdb.d/70-av-production.hwdb
 -rw-r--r-- root/root    usr/lib/udev/hwdb.d/70-cameras.hwdb
@@ -900,9 +938,11 @@ drwxr-xr-x root/root    usr/lib/udev/rules.d/
 -rw-r--r-- root/root    usr/lib/udev/rules.d/60-persistent-storage-mtd.rules
 -rw-r--r-- root/root    usr/lib/udev/rules.d/60-persistent-storage-tape.rules
 -rw-r--r-- root/root    usr/lib/udev/rules.d/60-persistent-storage.rules
+-rw-r--r-- root/root    usr/lib/udev/rules.d/60-persistent-usb.rules
 -rw-r--r-- root/root    usr/lib/udev/rules.d/60-persistent-v4l.rules
 -rw-r--r-- root/root    usr/lib/udev/rules.d/60-sensor.rules
 -rw-r--r-- root/root    usr/lib/udev/rules.d/60-serial.rules
+-rw-r--r-- root/root    usr/lib/udev/rules.d/61-block-hwdb.rules
 -rw-r--r-- root/root    usr/lib/udev/rules.d/64-btrfs.rules
 -rw-r--r-- root/root    usr/lib/udev/rules.d/65-integration.rules
 -rw-r--r-- root/root    usr/lib/udev/rules.d/70-camera.rules
@@ -919,6 +959,7 @@ drwxr-xr-x root/root    usr/lib/udev/rules.d/
 -rw-r--r-- root/root    usr/lib/udev/rules.d/78-sound-card.rules
 -rw-r--r-- root/root    usr/lib/udev/rules.d/80-drivers.rules
 -rw-r--r-- root/root    usr/lib/udev/rules.d/80-net-setup-link.rules
+-rw-r--r-- root/root    usr/lib/udev/rules.d/80-thunderbolt.rules
 -rw-r--r-- root/root    usr/lib/udev/rules.d/81-net-bridge.rules
 -rw-r--r-- root/root    usr/lib/udev/rules.d/81-net-dhcp.rules
 -rw-r--r-- root/root    usr/lib/udev/rules.d/82-net-auto-link-local.rules
@@ -960,8 +1001,12 @@ drwxr-xr-x root/root    usr/share/bash-completion/completions/
 -rw-r--r-- root/root    usr/share/bash-completion/completions/systemd-dissect
 -rw-r--r-- root/root    usr/share/bash-completion/completions/systemd-hwdb
 -rw-r--r-- root/root    usr/share/bash-completion/completions/systemd-id128
+-rw-r--r-- root/root    usr/share/bash-completion/completions/systemd-manifest
+-rw-r--r-- root/root    usr/share/bash-completion/completions/systemd-notify
 -rw-r--r-- root/root    usr/share/bash-completion/completions/systemd-nspawn
 -rw-r--r-- root/root    usr/share/bash-completion/completions/systemd-path
+-rw-r--r-- root/root    usr/share/bash-completion/completions/systemd-pty-forward
+-rw-r--r-- root/root    usr/share/bash-completion/completions/systemd-repart
 -rw-r--r-- root/root    usr/share/bash-completion/completions/systemd-resolve
 -rw-r--r-- root/root    usr/share/bash-completion/completions/systemd-run
 -rw-r--r-- root/root    usr/share/bash-completion/completions/systemd-sysext
@@ -1146,12 +1191,21 @@ drwxr-xr-x root/root    usr/share/locale/lo/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/lt/
 drwxr-xr-x root/root    usr/share/locale/lt/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/lt/LC_MESSAGES/systemd.mo
+drwxr-xr-x root/root    usr/share/locale/lv/
+drwxr-xr-x root/root    usr/share/locale/lv/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/lv/LC_MESSAGES/systemd.mo
+drwxr-xr-x root/root    usr/share/locale/mn_CN/
+drwxr-xr-x root/root    usr/share/locale/mn_CN/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/mn_CN/LC_MESSAGES/systemd.mo
 drwxr-xr-x root/root    usr/share/locale/nb_NO/
 drwxr-xr-x root/root    usr/share/locale/nb_NO/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/nb_NO/LC_MESSAGES/systemd.mo
 drwxr-xr-x root/root    usr/share/locale/nl/
 drwxr-xr-x root/root    usr/share/locale/nl/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/systemd.mo
+drwxr-xr-x root/root    usr/share/locale/nn/
+drwxr-xr-x root/root    usr/share/locale/nn/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/nn/LC_MESSAGES/systemd.mo
 drwxr-xr-x root/root    usr/share/locale/pa/
 drwxr-xr-x root/root    usr/share/locale/pa/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/pa/LC_MESSAGES/systemd.mo
@@ -1239,11 +1293,13 @@ drwxr-xr-x root/root    usr/share/man/man1/
 -rw-r--r-- root/root    usr/share/man/man1/systemd-dissect.1.gz
 -rw-r--r-- root/root    usr/share/man/man1/systemd-escape.1.gz
 -rw-r--r-- root/root    usr/share/man/man1/systemd-id128.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/systemd-imds-import-initrd.service.1.gz
 -rw-r--r-- root/root    usr/share/man/man1/systemd-imds-import.service.1.gz
 -rw-r--r-- root/root    usr/share/man/man1/systemd-imds.1.gz
 -rw-r--r-- root/root    usr/share/man/man1/systemd-inhibit.1.gz
 -rw-r--r-- root/root    usr/share/man/man1/systemd-keyutil.1.gz
 -rw-r--r-- root/root    usr/share/man/man1/systemd-machine-id-setup.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/systemd-manifest.1.gz
 -rw-r--r-- root/root    usr/share/man/man1/systemd-mount.1.gz
 -rw-r--r-- root/root    usr/share/man/man1/systemd-mstack.1.gz
 -rw-r--r-- root/root    usr/share/man/man1/systemd-mute-console.1.gz
@@ -1364,6 +1420,7 @@ drwxr-xr-x root/root    usr/share/man/man3/
 -rw-r--r-- root/root    usr/share/man/man3/SD_JOURNAL_ALL_NAMESPACES.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/SD_JOURNAL_APPEND.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/SD_JOURNAL_CURRENT_USER.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JOURNAL_DATA_SKIP_FIELD.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/SD_JOURNAL_FOREACH.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/SD_JOURNAL_FOREACH_BACKWARDS.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/SD_JOURNAL_FOREACH_DATA.3.gz
@@ -1378,6 +1435,52 @@ drwxr-xr-x root/root    usr/share/man/man3/
 -rw-r--r-- root/root    usr/share/man/man3/SD_JOURNAL_SUPPRESS_LOCATION.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/SD_JOURNAL_SYSTEM.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/SD_JOURNAL_TAKE_DIRECTORY_FD.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_ARRAY.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_BASE32HEX.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_BASE64.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_BOOLEAN.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_BYTE_ARRAY.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_CALLBACK.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_EMPTY_ARRAY.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_EMPTY_OBJECT.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_HEX.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_ID128.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_INTEGER.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_LITERAL.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_NULL.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_OBJECT.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_OCTESCAPE.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_ARRAY.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_BASE32HEX.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_BASE64.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_BOOLEAN.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_BYTE_ARRAY.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_CALLBACK.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_CONDITION.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_EMPTY_ARRAY.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_EMPTY_OBJECT.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_HEX.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_ID128.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_INTEGER.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_LITERAL.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_NULL.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_OBJECT.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_OCTESCAPE.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_REAL.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_STRING.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_STRV.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_UNSIGNED.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_UUID.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_VARIANT.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_PAIR_VARIANT_ARRAY.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_REAL.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_STRING.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_STRV.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_UNSIGNED.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_UUID.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_VARIANT.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/SD_JSON_BUILD_VARIANT_ARRAY.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/SD_JSON_PARSE_DONATE_FD.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/SD_JSON_PARSE_MUST_BE_ARRAY.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/SD_JSON_PARSE_MUST_BE_OBJECT.3.gz
@@ -1907,6 +2010,7 @@ drwxr-xr-x root/root    usr/share/man/man3/
 -rw-r--r-- root/root    usr/share/man/man3/sd_journal_get_cutoff_realtime_usec.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_journal_get_data.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_journal_get_data_threshold.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_journal_get_data_to_fd.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_journal_get_events.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_journal_get_fd.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_journal_get_monotonic_usec.3.gz
@@ -1953,6 +2057,10 @@ drwxr-xr-x root/root    usr/share/man/man3/
 -rw-r--r-- root/root    usr/share/man/man3/sd_journal_stream_fd_with_namespace.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_journal_test_cursor.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_journal_wait.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_json_build.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_json_build_callback_t.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_json_buildo.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_json_buildv.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_json_dispatch_const_string.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_json_dispatch_double.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_json_dispatch_id128.3.gz
@@ -1981,6 +2089,7 @@ drwxr-xr-x root/root    usr/share/man/man3/
 -rw-r--r-- root/root    usr/share/man/man3/sd_json_parse_file_at.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_json_parse_with_source.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_json_parse_with_source_continue.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_json_variant_new_object.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_listen_fds.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_listen_fds_with_names.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_login_monitor.3.gz
@@ -2004,16 +2113,20 @@ drwxr-xr-x root/root    usr/share/man/man3/
 -rw-r--r-- root/root    usr/share/man/man3/sd_peer_get_session.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_peer_get_slice.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_peer_get_unit.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_peer_get_unit_cgroup.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_peer_get_user_slice.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_peer_get_user_unit.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_peer_get_user_unit_cgroup.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_pid_get_cgroup.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_pid_get_machine_name.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_pid_get_owner_uid.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_pid_get_session.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_pid_get_slice.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_pid_get_unit.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_pid_get_unit_cgroup.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_pid_get_user_slice.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_pid_get_user_unit.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_pid_get_user_unit_cgroup.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_pid_notify.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_pid_notify_barrier.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_pid_notify_with_fds.3.gz
@@ -2026,8 +2139,10 @@ drwxr-xr-x root/root    usr/share/man/man3/
 -rw-r--r-- root/root    usr/share/man/man3/sd_pidfd_get_session.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_pidfd_get_slice.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_pidfd_get_unit.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_pidfd_get_unit_cgroup.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_pidfd_get_user_slice.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_pidfd_get_user_unit.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_pidfd_get_user_unit_cgroup.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_seat_can_graphical.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_seat_can_tty.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_seat_get_active.3.gz
@@ -2065,7 +2180,14 @@ drwxr-xr-x root/root    usr/share/man/man3/
 -rw-r--r-- root/root    usr/share/man/man3/sd_varlink_connect_fd.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_varlink_connect_fd_pair.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_varlink_connect_url.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_varlink_deserialize.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_varlink_get_connection_id.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_varlink_get_description.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_varlink_idl_format.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_varlink_idl_format_json.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_varlink_invoke_and_upgrade.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_varlink_invoke_and_upgradeb.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_varlink_invoke_and_upgradebo.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_varlink_is_connected.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_varlink_is_idle.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_varlink_push_dup_fd.3.gz
@@ -2077,14 +2199,23 @@ drwxr-xr-x root/root    usr/share/man/man3/
 -rw-r--r-- root/root    usr/share/man/man3/sd_varlink_send.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_varlink_sendb.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_varlink_sendbo.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_varlink_serialize.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_varlink_server_claim_connection.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_varlink_server_deserialize.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_varlink_server_disconnect_unclaimed_connections.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_varlink_server_listen_address.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_varlink_server_listen_auto.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_varlink_server_listen_fd.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_varlink_server_listen_name.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_varlink_server_new.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_varlink_server_serialize.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_varlink_server_set_idle_timeout.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_varlink_server_set_read_timeout.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_varlink_set_description.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_varlink_set_relative_timeout.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_varlink_set_serialize_pending.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_varlink_upgrade_t.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/sd_varlink_wants_reply.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/sd_watchdog_enabled.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/udev_device_get_action.3.gz
 -rw-r--r-- root/root    usr/share/man/man3/udev_device_get_current_tags_list_entry.3.gz
@@ -2179,6 +2310,7 @@ drwxr-xr-x root/root    usr/share/man/man5/
 -rw-r--r-- root/root    usr/share/man/man5/logind.conf.d.5.gz
 -rw-r--r-- root/root    usr/share/man/man5/machine-id.5.gz
 -rw-r--r-- root/root    usr/share/man/man5/machine-info.5.gz
+-rw-r--r-- root/root    usr/share/man/man5/machine-tags.d.5.gz
 -rw-r--r-- root/root    usr/share/man/man5/modules-load.d.5.gz
 -rw-r--r-- root/root    usr/share/man/man5/networkd.conf.5.gz
 -rw-r--r-- root/root    usr/share/man/man5/networkd.conf.d.5.gz
@@ -2201,6 +2333,8 @@ drwxr-xr-x root/root    usr/share/man/man5/
 -rw-r--r-- root/root    usr/share/man/man5/pstore.conf.5.gz
 -rw-r--r-- root/root    usr/share/man/man5/pstore.conf.d.5.gz
 -rw-r--r-- root/root    usr/share/man/man5/repart.d.5.gz
+-rw-r--r-- root/root    usr/share/man/man5/report-geoip.conf.5.gz
+-rw-r--r-- root/root    usr/share/man/man5/report-geoip.conf.d.5.gz
 -rw-r--r-- root/root    usr/share/man/man5/resolved.conf.5.gz
 -rw-r--r-- root/root    usr/share/man/man5/resolved.conf.d.5.gz
 -rw-r--r-- root/root    usr/share/man/man5/sleep.conf.d.5.gz
@@ -2361,6 +2495,7 @@ drwxr-xr-x root/root    usr/share/man/man8/
 -rw-r--r-- root/root    usr/share/man/man8/systemd-journal-upload.service.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-journald-audit.socket.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-journald-dev-log.socket.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-journald-metrics.socket.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-journald-varlink@.socket.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-journald.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-journald.service.8.gz
@@ -2368,13 +2503,17 @@ drwxr-xr-x root/root    usr/share/man/man8/
 -rw-r--r-- root/root    usr/share/man/man8/systemd-journald@.service.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-journald@.socket.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-kexec.service.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-keyring-setup.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-keyring-setup.service.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-localed.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-localed.service.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-logind-metrics.socket.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-logind.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-logind.service.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-loop@.service.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-machine-id-commit.service.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-machine-tag@.service.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-machine-tags.service.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-machined.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-machined.service.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-makefs.8.gz
@@ -2410,9 +2549,27 @@ drwxr-xr-x root/root    usr/share/man/man8/
 -rw-r--r-- root/root    usr/share/man/man8/systemd-remount-fs.service.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-repart.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-repart.service.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-report-diskhealth.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-report-diskhealth.socket.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-report-diskhealth@.service.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-report-diskspace.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-report-diskspace.socket.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-report-diskspace@.service.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-report-files.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-report-files.socket.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-report-files@.service.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-report-geoip.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-report-geoip.socket.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-report-geoip@.service.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-report-hwmon.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-report-hwmon.socket.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-report-hwmon@.service.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-report-netstat.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-report-netstat.socket.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-report-netstat@.service.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-report-power-source.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-report-power-source.socket.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-report-power-source@.service.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-report-sign-plain.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-report-sign-plain.socket.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-report-sign-plain@.service.8.gz
@@ -2470,6 +2627,7 @@ drwxr-xr-x root/root    usr/share/man/man8/
 -rw-r--r-- root/root    usr/share/man/man8/systemd-udevd.service.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-update-done.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-update-done.service.8.gz
+-rw-r--r-- root/root    usr/share/man/man8/systemd-update-helper.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-update-utmp.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-update-utmp.service.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-user-sessions.8.gz
@@ -2492,6 +2650,7 @@ drwxr-xr-x root/root    usr/share/pkgconfig/
 -rw-r--r-- root/root    usr/share/pkgconfig/udev.pc
 drwxr-xr-x root/root    usr/share/polkit-1/
 drwxr-xr-x root/root    usr/share/polkit-1/actions/
+-rw-r--r-- root/root    usr/share/polkit-1/actions/io.systemd.VarlinkMonitor.policy
 -rw-r--r-- root/root    usr/share/polkit-1/actions/io.systemd.ask-password.policy
 -rw-r--r-- root/root    usr/share/polkit-1/actions/io.systemd.credentials.policy
 -rw-r--r-- root/root    usr/share/polkit-1/actions/io.systemd.cryptenroll.policy
@@ -2546,14 +2705,19 @@ drwxr-xr-x root/root    usr/share/zsh/site-functions/
 -rw-r--r-- root/root    usr/share/zsh/site-functions/_systemd-analyze
 -rw-r--r-- root/root    usr/share/zsh/site-functions/_systemd-cryptenroll
 -rw-r--r-- root/root    usr/share/zsh/site-functions/_systemd-delta
+-rw-r--r-- root/root    usr/share/zsh/site-functions/_systemd-dissect
 -rw-r--r-- root/root    usr/share/zsh/site-functions/_systemd-hwdb
 -rw-r--r-- root/root    usr/share/zsh/site-functions/_systemd-id128
 -rw-r--r-- root/root    usr/share/zsh/site-functions/_systemd-inhibit
+-rw-r--r-- root/root    usr/share/zsh/site-functions/_systemd-manifest
 -rw-r--r-- root/root    usr/share/zsh/site-functions/_systemd-nspawn
 -rw-r--r-- root/root    usr/share/zsh/site-functions/_systemd-path
+-rw-r--r-- root/root    usr/share/zsh/site-functions/_systemd-pty-forward
+-rw-r--r-- root/root    usr/share/zsh/site-functions/_systemd-repart
 -rw-r--r-- root/root    usr/share/zsh/site-functions/_systemd-run
 -rw-r--r-- root/root    usr/share/zsh/site-functions/_systemd-sysinstall
 -rw-r--r-- root/root    usr/share/zsh/site-functions/_systemd-tmpfiles
+-rw-r--r-- root/root    usr/share/zsh/site-functions/_systemd-vpick
 -rw-r--r-- root/root    usr/share/zsh/site-functions/_timedatectl
 -rw-r--r-- root/root    usr/share/zsh/site-functions/_udevadm
 -rw-r--r-- root/root    usr/share/zsh/site-functions/_userdbctl
