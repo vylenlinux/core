@@ -547,7 +547,6 @@ lrwxrwxrwx root/root    usr/lib/systemd/system/system-update-pre.target.wants/sy
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-journald@.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-journald@.socket
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-kexec.service
--rw-r--r-- root/root    usr/lib/systemd/system/systemd-keyring-setup.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-localed.service
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-logind-metrics.socket
 -rw-r--r-- root/root    usr/lib/systemd/system/systemd-logind-varlink.socket
@@ -705,7 +704,6 @@ lrwxrwxrwx root/root    usr/lib/systemd/systemd-cryptsetup -> ../../bin/systemd-
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-journal-remote
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-journal-upload
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-journald
--rwxr-xr-x root/root    usr/lib/systemd/systemd-keyring-setup
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-keyutil
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-localed
 -rwxr-xr-x root/root    usr/lib/systemd/systemd-logind
@@ -2503,8 +2501,6 @@ drwxr-xr-x root/root    usr/share/man/man8/
 -rw-r--r-- root/root    usr/share/man/man8/systemd-journald@.service.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-journald@.socket.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-kexec.service.8.gz
--rw-r--r-- root/root    usr/share/man/man8/systemd-keyring-setup.8.gz
--rw-r--r-- root/root    usr/share/man/man8/systemd-keyring-setup.service.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-localed.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-localed.service.8.gz
 -rw-r--r-- root/root    usr/share/man/man8/systemd-logind-metrics.socket.8.gz

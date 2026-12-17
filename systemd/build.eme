@@ -8,7 +8,7 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=systemd
 version=263
 release=1
-source="${name}-${version}.tar.gz::https://github.com/${name}/${name}/archive/refs/tags/v${version}.tar.gz"
+source="https://github.com/${name}/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
 build() {
     sed \
@@ -19,7 +19,6 @@ build() {
     vylen-meson "${name}-${version}" build \
         -Ddefault-dnssec=no \
         -Dfirstboot=false \
-        -Dinstall-tests=false \
         -Dman=auto \
         -Dsysusers=true \
         -Drpmmacrosdir=no \
@@ -34,6 +33,7 @@ build() {
         -Dsplit-bin=false \
         -Dkernel-install=false \
         -Dsysupdated=disabled \
+        -Drust=disabled \
         -Ddocdir="/usr/share/doc/${name}-${version}" \
         -Dcompat-sysv-interfaces=false \
         -Dfallback-hostname='vylen' \
@@ -56,7 +56,7 @@ build() {
     rm -rf "${PKG}/usr/share/factory"
     chmod 2755 "${PKG}/var/log/journal"
 
-    do_pam systemd-user
+    do_pam "${name}-user"
     do_systemd_system_eg 10-vylen
     do_systemd_system_preset 99-default
 }
