@@ -1,4 +1,4 @@
-# /etc/protocols, created 2026-12-18T13:48:31+0100
+# /etc/protocols, created 2026-12-19T15:45:47+0100
 # Source: https://www.iana.org/assignments/protocol-numbers/protocol-numbers.xml
 hopopt         0 HOPOPT
 icmp           1 ICMP
