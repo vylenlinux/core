@@ -7,12 +7,12 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=ncurses
 version=6.6
-release=5
+release=6
 
 _version="$(printf "%s" "${version}" | sed 's/\./_/g')"
-snapshot=20261212
+snapshot=20261219
 
-source="${name}-${version}-${snapshot}.tar.gz::https://github.com/ThomasDickey/${name}-snapshots/archive/v${_version}_${snapshot}.tar.gz"
+source="https://github.com/ThomasDickey/${name}-snapshots/archive/v${_version}_${snapshot}/${name}-${version}-${snapshot}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
