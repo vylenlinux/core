@@ -4,9 +4,11 @@ drwxr-xr-x root/root    usr/bin/
 -rwxr-xr-x root/root    usr/bin/git-bisect-rebase
 -rwxr-xr-x root/root    usr/bin/git-bisect-rebase--callback
 -rwxr-xr-x root/root    usr/bin/git-bisect-rebase--continue
+-rwxr-xr-x root/root    usr/bin/git-bisect-rebase--iteration
 -rwxr-xr-x root/root    usr/bin/grepc
 -rwxr-xr-x root/root    usr/bin/grepc_c
 -rwxr-xr-x root/root    usr/bin/grepc_mk
+-rwxr-xr-x root/root    usr/bin/lman
 -rwxr-xr-x root/root    usr/bin/mansect
 -rwxr-xr-x root/root    usr/bin/mansectf
 -rwxr-xr-x root/root    usr/bin/pdfman
@@ -24,6 +26,7 @@ drwxr-xr-x root/root    usr/share/man/man1/
 -rw-r--r-- root/root    usr/share/man/man1/iconv.1.gz
 -rw-r--r-- root/root    usr/share/man/man1/intro.1.gz
 -rw-r--r-- root/root    usr/share/man/man1/ldd.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/lman.1.gz
 -rw-r--r-- root/root    usr/share/man/man1/locale.1.gz
 -rw-r--r-- root/root    usr/share/man/man1/localedef.1.gz
 -rw-r--r-- root/root    usr/share/man/man1/mansect.1.gz
@@ -119,6 +122,8 @@ drwxr-xr-x root/root    usr/share/man/man2/
 -rw-r--r-- root/root    usr/share/man/man2/fdatasync.2.gz
 -rw-r--r-- root/root    usr/share/man/man2/fdetach.2.gz
 -rw-r--r-- root/root    usr/share/man/man2/fgetxattr.2.gz
+-rw-r--r-- root/root    usr/share/man/man2/file_getattr.2.gz
+-rw-r--r-- root/root    usr/share/man/man2/file_setattr.2.gz
 -rw-r--r-- root/root    usr/share/man/man2/finit_module.2.gz
 -rw-r--r-- root/root    usr/share/man/man2/flistxattr.2.gz
 -rw-r--r-- root/root    usr/share/man/man2/flock.2.gz
@@ -580,8 +585,10 @@ drwxr-xr-x root/root    usr/share/man/man2const/
 -rw-r--r-- root/root    usr/share/man/man2const/FUTEX_WAKE_BITSET.2const.gz
 -rw-r--r-- root/root    usr/share/man/man2const/FUTEX_WAKE_OP.2const.gz
 -rw-r--r-- root/root    usr/share/man/man2const/F_ADD_SEALS.2const.gz
+-rw-r--r-- root/root    usr/share/man/man2const/F_CREATED_QUERY.2const.gz
 -rw-r--r-- root/root    usr/share/man/man2const/F_DUPFD.2const.gz
 -rw-r--r-- root/root    usr/share/man/man2const/F_DUPFD_CLOEXEC.2const.gz
+-rw-r--r-- root/root    usr/share/man/man2const/F_DUPFD_QUERY.2const.gz
 -rw-r--r-- root/root    usr/share/man/man2const/F_GETDELEG.2const.gz
 -rw-r--r-- root/root    usr/share/man/man2const/F_GETFD.2const.gz
 -rw-r--r-- root/root    usr/share/man/man2const/F_GETFL.2const.gz
