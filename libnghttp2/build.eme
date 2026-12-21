@@ -8,7 +8,7 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=libnghttp2
 version=1.72.0
 release=1
-source="https://github.com/nghttp2/nghttp2/releases/download/v${version}/nghttp2-${version}.tar.xz"
+source="${name}-${version}.tar.xz::https://github.com/nghttp2/nghttp2/releases/download/v${version}/nghttp2-${version}.tar.xz"
 
 build() {
     # shellcheck disable=SC2164
