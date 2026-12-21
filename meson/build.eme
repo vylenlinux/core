@@ -6,24 +6,20 @@ homepage="https://mesonbuild.com/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=meson
-version=1.12.1
+version=1.13.0
 release=1
 
 source="https://github.com/mesonbuild/${name}/releases/download/${version}/${name}-${version}.tar.gz
-    vylen-meson
-    0001-Skip-broken-tests.patch
-    0002-Update-tests-to-work-with-CUDA-13.patch"
+    vylen-${name}"
 
 build() {
     # shellcheck disable=SC2164
     cd "${name}-${version}"
 
-    patch -Np1 -i "${SRC}/0001-Skip-broken-tests.patch"
-    patch -Np1 -i "${SRC}/0002-Update-tests-to-work-with-CUDA-13.patch"
+    gpep517 build-wheel \
+        --wheel-dir .dist \
+        --output-fd 3 3>&1 >&2
 
-    python3 setup.py build
-    python3 setup.py install --root="${PKG}"
-
-    # meson build wrapper
-    install -Dm755 "${SRC}/vylen-meson" -t "${PKG}/usr/bin/"
+    python3 -m installer -d "${PKG}" .dist/*.whl
+    install -Dm755 "${SRC}/vylen-${name}" -t "${PKG}/usr/bin/"
 }
