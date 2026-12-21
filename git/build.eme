@@ -6,12 +6,12 @@ homepage="https://git-scm.com/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=git
-version=2.56.1
+version=2.98.0
 release=1
 source="https://www.kernel.org/pub/software/scm/${name}/${name}-${version}.tar.xz"
 
 build() {
-    sed -i "s|git_exec_path = libexec|& / 'git-core'|" -i "${name}-${version}/meson.build"
+    sed "s|git_exec_path = libexec|& / 'git-core'|" -i "${name}-${version}/meson.build"
 
     vylen-meson "${name}-${version}" build \
         -Druntime_prefix=true \
