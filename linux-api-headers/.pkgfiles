@@ -421,6 +421,7 @@ drwxr-xr-x root/root    usr/include/linux/io_uring/
 -rw-r--r-- root/root    usr/include/linux/iso_fs.h
 -rw-r--r-- root/root    usr/include/linux/issei.h
 -rw-r--r-- root/root    usr/include/linux/isst_if.h
+-rw-r--r-- root/root    usr/include/linux/it6625.h
 -rw-r--r-- root/root    usr/include/linux/ivtv.h
 -rw-r--r-- root/root    usr/include/linux/ivtvfb.h
 -rw-r--r-- root/root    usr/include/linux/jffs2.h
@@ -475,6 +476,8 @@ drwxr-xr-x root/root    usr/include/linux/media/raspberrypi/
 -rw-r--r-- root/root    usr/include/linux/media/raspberrypi/pisp_common.h
 -rw-r--r-- root/root    usr/include/linux/media/raspberrypi/pisp_fe_config.h
 -rw-r--r-- root/root    usr/include/linux/media/raspberrypi/pisp_fe_statistics.h
+drwxr-xr-x root/root    usr/include/linux/media/st/
+-rw-r--r-- root/root    usr/include/linux/media/st/dcmipp_config.h
 -rw-r--r-- root/root    usr/include/linux/media/v4l2-isp.h
 -rw-r--r-- root/root    usr/include/linux/mei.h
 -rw-r--r-- root/root    usr/include/linux/mei_uuid.h
@@ -690,6 +693,7 @@ drwxr-xr-x root/root    usr/include/linux/nfsd/
 -rw-r--r-- root/root    usr/include/linux/npcm-video.h
 -rw-r--r-- root/root    usr/include/linux/nsfs.h
 -rw-r--r-- root/root    usr/include/linux/nsm.h
+-rw-r--r-- root/root    usr/include/linux/ntfs.h
 -rw-r--r-- root/root    usr/include/linux/ntsync.h
 -rw-r--r-- root/root    usr/include/linux/nubus.h
 -rw-r--r-- root/root    usr/include/linux/nvme_ioctl.h
