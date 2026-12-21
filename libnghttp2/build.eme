@@ -6,20 +6,22 @@ homepage="https://nghttp2.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libnghttp2
-version=1.71.0
+version=1.72.0
 release=1
 source="https://github.com/nghttp2/nghttp2/releases/download/v${version}/nghttp2-${version}.tar.xz"
 
 build() {
     # shellcheck disable=SC2164
     cd "nghttp2-${version}"
-    autoreconf -i
+    autoreconf -fi
 
     ./configure \
         --prefix=/usr \
+        \
+        --enable-lib-only \
+        \
         --disable-examples \
-        --disable-python-bindings \
-        --enable-lib-only
+        --disable-static
 
     make
     make DESTDIR="${PKG}" install
