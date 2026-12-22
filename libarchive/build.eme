@@ -6,9 +6,9 @@ homepage="https://libarchive.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libarchive
-version=3.8.11
+version=3.8.12
 release=1
-source="${name}-${version}.tar.gz::https://github.com/${name}/${name}/archive/refs/tags/v${version}.tar.gz"
+source="https://github.com/${name}/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
@@ -17,13 +17,11 @@ build() {
 
     ./configure \
         --prefix=/usr \
-        --disable-bsdcat \
-        --without-iconv \
-        --without-lz4 \
-        --without-zstd \
+        \
+        --disable-static \
+        \
         --without-nettle \
-        --without-xml2 \
-        --disable-static
+        --without-xml2
 
     make
     make DESTDIR="${PKG}" install
