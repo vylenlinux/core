@@ -6,7 +6,7 @@ homepage="https://git.kernel.org/pub/scm/network/iproute2/iproute2.git"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=iproute2
-version=7.3.0
+version=7.4.0
 release=1
 
 source="https://git.kernel.org/pub/scm/network/${name}/${name}.git/snapshot/${name}-${version}.tar.gz
