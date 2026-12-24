@@ -6,7 +6,7 @@ homepage="https://github.com/shadow-maint/shadow"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=shadow
-version=4.21.0
+version=4.21.1
 release=1
 
 backup="etc/login.defs
