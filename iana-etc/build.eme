@@ -6,7 +6,7 @@ homepage="https://www.iana.org/protocols"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=iana-etc
-version=20261218
+version=20261224
 release=1
 
 source="services
