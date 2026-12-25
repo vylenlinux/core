@@ -822,6 +822,7 @@ drwxr-xr-x root/root    usr/share/vim/vim92/ftplugin/
 -rw-r--r-- root/root    usr/share/vim/vim92/ftplugin/go.vim
 -rw-r--r-- root/root    usr/share/vim/vim92/ftplugin/goaccess.vim
 -rw-r--r-- root/root    usr/share/vim/vim92/ftplugin/gomod.vim
+-rw-r--r-- root/root    usr/share/vim/vim92/ftplugin/gowork.vim
 -rw-r--r-- root/root    usr/share/vim/vim92/ftplugin/gpg.vim
 -rw-r--r-- root/root    usr/share/vim/vim92/ftplugin/gprof.vim
 -rw-r--r-- root/root    usr/share/vim/vim92/ftplugin/graphql.vim
