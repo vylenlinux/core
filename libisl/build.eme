@@ -6,7 +6,7 @@ homepage="https://libisl.sourceforge.io"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libisl
-version=0.28
+version=0.28.1
 release=1
 source="${name}-${version}.tar.bz2::https://libisl.sourceforge.io/isl-${version}.tar.bz2"
 
@@ -16,9 +16,7 @@ build() {
 
     ./configure \
         --prefix=/usr \
-        --mandir=/usr/share/man \
-        --infodir=/usr/share/info \
-        --localstatedir=/var
+        --disable-static
 
     make
     make DESTDIR="${PKG}" install

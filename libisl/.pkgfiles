@@ -69,11 +69,10 @@ drwxr-xr-x root/root    usr/include/isl/
 -rw-r--r-- root/root    usr/include/isl/version.h
 -rw-r--r-- root/root    usr/include/isl/vertices.h
 drwxr-xr-x root/root    usr/lib/
--rw-r--r-- root/root    usr/lib/libisl.a
-lrwxrwxrwx root/root    usr/lib/libisl.so -> libisl.so.23.5.0
-lrwxrwxrwx root/root    usr/lib/libisl.so.23 -> libisl.so.23.5.0
--rwxr-xr-x root/root    usr/lib/libisl.so.23.5.0
--rw-r--r-- root/root    usr/lib/libisl.so.23.5.0-gdb.py
+lrwxrwxrwx root/root    usr/lib/libisl.so -> libisl.so.23.5.1
+lrwxrwxrwx root/root    usr/lib/libisl.so.23 -> libisl.so.23.5.1
+-rwxr-xr-x root/root    usr/lib/libisl.so.23.5.1
+-rw-r--r-- root/root    usr/lib/libisl.so.23.5.1-gdb.py
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/isl.pc
 drwxr-xr-x root/root    usr/share/
