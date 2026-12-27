@@ -7,10 +7,10 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=ncurses
 version=6.6
-release=6
+release=7
 
-_version="$(printf "%s" "${version}" | sed 's/\./_/g')"
-snapshot=20261219
+_version="$(printf "%s" "${version}" | tr '.' '_')"
+snapshot=20261226
 
 source="https://github.com/ThomasDickey/${name}-snapshots/archive/v${_version}_${snapshot}/${name}-${version}-${snapshot}.tar.gz"
 
