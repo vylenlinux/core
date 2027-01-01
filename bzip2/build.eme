@@ -7,36 +7,35 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=bzip2
 version=1.0.8
-release=2
-
-source="https://www.sourceware.org/pub/${name}/${name}-${version}.tar.gz
-    ${name}.pc"
+release=3
+source="https://www.sourceware.org/pub/${name}/${name}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
     cd "${name}-${version}"
 
     # shellcheck disable=SC2016
-    sed -i 's@\(ln -s -f \)$(PREFIX)/bin/@\1@' Makefile
-    sed -i "s@(PREFIX)/man@(PREFIX)/share/man@g" Makefile
+    sed 's@\(ln -s -f \)$(PREFIX)/bin/@\1@' -i Makefile
+    sed "s@(PREFIX)/man@(PREFIX)/share/man@g" -i Makefile
 
     # use our optimization
-    sed -i "s|-O2|${CFLAGS}|g" Makefile
-    sed -i "s|-O2|${CFLAGS}|g" Makefile-libbz2_so
+    sed "s|-O2|${CFLAGS}|g" -i Makefile
+    sed "s|-O2|${CFLAGS}|g" -i Makefile-libbz2_so
 
     make -f Makefile-libbz2_so
     make
     make PREFIX="${PKG}/usr" install
 
     install -Dm755 "${name}-shared" "${PKG}/usr/bin/${name}"
-    cp -a libbz2.so* -t "${PKG}/usr/lib/"
+    mv libbz2.so* -t "${PKG}/usr/lib/"
 
     rm "${PKG}/usr/bin/bunzip2" \
-        "${PKG}/usr/bin/bzcat"
+        "${PKG}/usr/bin/bzcat" \
+        "${PKG}/usr/lib/libbz2.a"
 
     ln -s "${name}" "${PKG}/usr/bin/bunzip2"
     ln -s "${name}" "${PKG}/usr/bin/bzcat"
     ln -s libbz2.so.1.0 "${PKG}/usr/lib/libbz2.so"
 
-    install -Dm644 "${SRC}/${name}.pc" -t "${PKG}/usr/lib/pkgconfig/"
+    do_pkgconfig "${name}"
 }
